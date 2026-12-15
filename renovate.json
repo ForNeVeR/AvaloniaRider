@@ -19,7 +19,8 @@
       "enabled": false,
       "description": ["rd-gen is managed by intellij-updater."],
       "matchPackageNames": [
-        "/com.jetbrains.rd:rd-gen/"
+        "/com.jetbrains.rd:rd-gen/",
+        "/com.jetbrains.rdgen/"
       ]
     }
   ],
