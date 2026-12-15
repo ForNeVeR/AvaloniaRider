@@ -6,9 +6,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) a
 
 When considering version compatibility (and thus incrementing the major version), we only consider the configuration file major user experience changes. The host IDE version is not considered a version compatibility factor (since otherwise we'd have to increase the major version pretty often and that would make no sense).
 
-## [Unreleased]
+## [1.15.1] - 2026-12-15
 ### Fixed
 - [#338: Unable to preview due to PlatformTarget set to x86](https://github.com/ForNeVeR/AvaloniaRider/issues/338). The previewer is now started using the .NET host matching the startup assembly architecture.
+- [#691](https://github.com/ForNeVeR/AvaloniaRider/pull/691): on Windows, the previewer process could sometimes be left running after closing the editor or the IDE, keeping the user's assemblies locked.
 
 ## [1.15.0] - 2026-11-13
 ### Changed
@@ -223,4 +224,5 @@ The initial plugin release. The plugin provides the following features for JetBr
 [1.13.0]: https://github.com/ForNeVeR/AvaloniaRider/compare/v1.12.0...v1.13.0
 [1.14.0]: https://github.com/ForNeVeR/AvaloniaRider/compare/v1.13.0...v1.14.0
 [1.15.0]: https://github.com/ForNeVeR/AvaloniaRider/compare/v1.14.0...v1.15.0
-[Unreleased]: https://github.com/ForNeVeR/AvaloniaRider/compare/v1.15.0...HEAD
+[1.15.1]: https://github.com/ForNeVeR/AvaloniaRider/compare/v1.15.0...v1.15.1
+[Unreleased]: https://github.com/ForNeVeR/AvaloniaRider/compare/v1.15.1...HEAD
