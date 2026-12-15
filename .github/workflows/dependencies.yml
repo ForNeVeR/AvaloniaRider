@@ -10,6 +10,10 @@ on:
       - main
   workflow_dispatch:
 
+concurrency:
+  group: ${{ github.workflow }}
+  queue: max
+
 jobs:
   main:
     runs-on: ubuntu-26.04
